@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سفر كلاسيك</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body dir="rtl">
+
+<!-- ═══ NAV ═══ -->
+<nav id="navbar">
+  <div class="logo">
+    <img src="logo-removebg-preview.png" alt="شعار سفر كلاسيك">
+    <p>سفر <span>كلاسيك</span></p>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="فتح القائمة">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+    <li><a href="#about"><i class="fas fa-info-circle"></i> حولنا</a></li>
+    <li><a href="#services"><i class="fas fa-suitcase-rolling"></i> خدماتنا</a></li>
+    <li><a href="#destinations"><i class="fas fa-map-marked-alt"></i> وجهاتنا</a></li>
+    <li><a href="#contact"><i class="fas fa-phone"></i> اتصل بنا</a></li>
+    <li>
+      <a href="index-en.html" class="lang-toggle" title="Switch to English">
+        <span class="lang-label active-lang">ع</span>
+        <i class="fas fa-globe"></i>
+        <span class="lang-label">EN</span>
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<header id="home">
+  <section class="hero">
+    <div class="hero-bg-dots" id="heroDots"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-star"></i> وجهتك الأولى للسفر والسياحة</div>
+      <h1>رحلتك تبدأ<br>مع <span class="highlight">سفر كلاسيك</span></h1>
+      <p>نقدم لك أفضل باقات الحج والعمرة والسياحة حول العالم، بأعلى مستوى من الخدمة والراحة والأمان.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary"><i class="fas fa-calendar-check"></i> احجز رحلتك الآن</a>
+        <a href="#destinations" class="btn-secondary"><i class="fas fa-compass"></i> استكشف الوجهات</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><div class="stat-num">+500</div><div class="stat-label">رحلة ناجحة</div></div>
+        <div class="stat-item"><div class="stat-num">+20</div><div class="stat-label">وجهة سياحية</div></div>
+        <div class="stat-item"><div class="stat-num">+1000</div><div class="stat-label">عميل سعيد</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 520 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="260" cy="220" r="200" fill="rgba(37,99,184,0.12)"/>
+        <circle cx="260" cy="220" r="200" stroke="rgba(245,166,35,0.18)" stroke-width="1.5" stroke-dasharray="8 6"/>
+        <ellipse cx="260" cy="390" rx="185" ry="22" fill="rgba(245,166,35,0.12)"/>
+        <path d="M 80 120 Q 200 60 360 100" stroke="rgba(245,166,35,0.35)" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+        <g transform="translate(340,88) rotate(-15)">
+          <path d="M0 0 L28 -8 L32 0 L28 8 Z" fill="#F5A623"/>
+          <path d="M8 -8 L18 -20 L22 -18 L14 -4Z" fill="#F5A623" opacity="0.7"/>
+          <path d="M8 8 L18 20 L22 18 L14 4Z" fill="#F5A623" opacity="0.7"/>
+        </g>
+        <g opacity="0.7"><ellipse cx="120" cy="130" rx="30" ry="16" fill="white"/><ellipse cx="100" cy="138" rx="22" ry="14" fill="white"/><ellipse cx="140" cy="138" rx="22" ry="14" fill="white"/></g>
+        <g opacity="0.5"><ellipse cx="390" cy="155" rx="24" ry="13" fill="white"/><ellipse cx="372" cy="162" rx="18" ry="11" fill="white"/><ellipse cx="408" cy="162" rx="18" ry="11" fill="white"/></g>
+        <g fill="#F5A623"><circle cx="440" cy="200" r="3" opacity="0.5"/><circle cx="75" cy="280" r="2.5" opacity="0.45"/><circle cx="420" cy="310" r="2" opacity="0.4"/></g>
+        <g transform="translate(90,230)">
+          <rect x="0" y="60" width="70" height="110" fill="#C8824A" rx="2"/>
+          <rect x="8" y="70" width="14" height="20" fill="rgba(255,255,255,0.25)" rx="2"/>
+          <rect x="28" y="70" width="14" height="20" fill="rgba(255,255,255,0.25)" rx="2"/>
+          <rect x="48" y="70" width="14" height="20" fill="rgba(255,255,255,0.25)" rx="2"/>
+          <rect x="18" y="100" width="34" height="70" fill="#b07040" rx="2"/>
+          <ellipse cx="35" cy="60" rx="35" ry="22" fill="#2E8B57"/>
+          <rect x="31" y="38" width="8" height="14" fill="#C8824A"/>
+          <rect x="-10" y="10" width="12" height="100" fill="#C8824A" rx="2"/>
+          <ellipse cx="-4" cy="10" rx="8" ry="5" fill="#d4935a"/>
+          <rect x="68" y="10" width="12" height="100" fill="#C8824A" rx="2"/>
+          <ellipse cx="74" cy="10" rx="8" ry="5" fill="#d4935a"/>
+        </g>
+        <g transform="translate(210,255)">
+          <rect x="0" y="0" width="100" height="110" fill="#1a1a2e" rx="3"/>
+          <rect x="0" y="28" width="100" height="22" fill="#8B6914" opacity="0.85"/>
+          <rect x="28" y="52" width="44" height="58" fill="#0d0d1a" rx="2"/>
+          <rect x="28" y="52" width="44" height="4" fill="#F5A623" opacity="0.5"/>
+        </g>
+        <g transform="translate(330,240)">
+          <rect x="0" y="70" width="90" height="100" fill="#4A90D9" rx="3"/>
+          <rect x="8" y="80" width="15" height="25" fill="rgba(255,255,255,0.3)" rx="2"/>
+          <rect x="30" y="80" width="30" height="40" fill="rgba(255,255,255,0.15)" rx="2"/>
+          <rect x="67" y="80" width="15" height="25" fill="rgba(255,255,255,0.3)" rx="2"/>
+          <rect x="-8" y="55" width="106" height="18" fill="#5a9de0" rx="2"/>
+          <ellipse cx="45" cy="55" rx="45" ry="28" fill="#D4A017"/>
+          <ellipse cx="45" cy="55" rx="40" ry="24" fill="#F0BE2A"/>
+          <rect x="41" y="28" width="8" height="16" fill="#D4A017"/>
+          <circle cx="45" cy="28" r="5" fill="#F5A623"/>
+        </g>
+        <ellipse cx="262" cy="378" rx="175" ry="16" fill="#3a9e4a" opacity="0.85"/>
+        <ellipse cx="262" cy="378" rx="155" ry="11" fill="#45b855" opacity="0.7"/>
+        <g transform="translate(180,348)"><rect x="3" y="20" width="6" height="18" fill="#5a3a1a"/><ellipse cx="6" cy="18" rx="12" ry="14" fill="#2d8a3e"/></g>
+        <g transform="translate(330,348)"><rect x="3" y="20" width="6" height="18" fill="#5a3a1a"/><ellipse cx="6" cy="18" rx="12" ry="14" fill="#2d8a3e"/></g>
+        <ellipse cx="260" cy="310" rx="190" ry="55" stroke="rgba(245,166,35,0.3)" stroke-width="2" stroke-dasharray="12 8" fill="none"/>
+        <g transform="translate(50,300)">
+          <rect x="0" y="0" width="90" height="36" rx="18" fill="rgba(26,58,107,0.85)" stroke="rgba(245,166,35,0.4)" stroke-width="1"/>
+          <text x="45" y="23" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" font-weight="700" fill="#F5A623">✈ حج وعمرة</text>
+        </g>
+        <g transform="translate(375,290)">
+          <rect x="0" y="0" width="96" height="36" rx="18" fill="rgba(26,58,107,0.85)" stroke="rgba(245,166,35,0.4)" stroke-width="1"/>
+          <text x="48" y="23" text-anchor="middle" font-family="Cairo,sans-serif" font-size="12" font-weight="700" fill="#F5A623">🌍 سياحة عالمية</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+</header>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="about" id="about">
+  <div class="about-content">
+    <div class="about-tag"><i class="fas fa-info-circle"></i> من نحن</div>
+    <h2>شركة رائدة في<br><span>عالم السفر والسياحة</span></h2>
+    <p>سفر كلاسيك شركة متخصصة في تقديم تجارب سفر فريدة ومميزة، تأسست بهدف تسهيل رحلات الحج والعمرة والسياحة العالمية لعملائنا الكرام.</p>
+    <p>فريقنا من الخبراء يعمل جاهداً لضمان أن كل رحلة تفوق توقعاتكم، مع التركيز على الجودة والراحة والأمان في كل تفصيلة.</p>
+    <div class="about-features">
+      <div class="about-feat"><i class="fas fa-shield-alt"></i> رحلات آمنة وموثوقة</div>
+      <div class="about-feat"><i class="fas fa-headset"></i> دعم على مدار الساعة</div>
+      <div class="about-feat"><i class="fas fa-tag"></i> أسعار تنافسية</div>
+    </div>
+    <a href="#contact" class="btn-primary"><i class="fas fa-arrow-left"></i> تواصل معنا</a>
+  </div>
+  <div class="about-visual">
+    <div class="about-img-wrap">
+      <img src="image-1.jpg" alt="الكعبة المشرفة">
+      <div class="about-badge">✈ +500 رحلة ناجحة</div>
+    </div>
+    <div class="about-img-decor"><img src="image-0.jpg" alt="معبد الأقصر"></div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section class="services" id="services">
+  <div class="section-header light">
+    <div class="section-label">خدماتنا</div>
+    <h2>ماذا نقدم لك؟</h2>
+    <p>باقات متنوعة تناسب جميع الأذواق والميزانيات، مع خدمة استثنائية في كل خطوة</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-kaaba"></i></div>
+      <h3>الحج والعمرة</h3>
+      <p>باقات متكاملة لأداء فريضة الحج والعمرة بأعلى مستوى من الخدمة والإقامة الفاخرة بالقرب من الحرمين الشريفين.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-globe-africa"></i></div>
+      <h3>السياحة العربية</h3>
+      <p>استكشف أجمل الوجهات العربية من الأهرامات المصرية إلى ناطحات سحاب دبي وكنوز التراث الإسلامي.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-globe-americas"></i></div>
+      <h3>السياحة العالمية</h3>
+      <p>رحلات إلى أجمل وجهات العالم في أوروبا وآسيا وأستراليا مع مرشدين سياحيين متخصصين.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-hotel"></i></div>
+      <h3>حجز الفنادق</h3>
+      <p>خدمة حجز فنادق من فئة الخمس نجوم في أفضل المواقع حول العالم بأسعار حصرية لعملائنا.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-plane-departure"></i></div>
+      <h3>حجز التذاكر</h3>
+      <p>نوفر لك أفضل أسعار تذاكر الطيران على جميع الخطوط مع ضمان أحسن الرحلات وأقصر وقت العبور.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-users"></i></div>
+      <h3>الرحلات الجماعية</h3>
+      <p>رحلات جماعية منظمة بأسعار مميزة تشمل جميع الخدمات من الإقامة والمواصلات والمرشد السياحي.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DESTINATIONS ═══ -->
+<section class="destinations" id="destinations">
+  <div class="section-header">
+    <div class="section-label">وجهاتنا</div>
+    <h2>اكتشف أجمل الوجهات</h2>
+    <p>من البقاع المقدسة إلى عجائب الدنيا، نأخذك إلى أكثر الأماكن سحراً وإلهاماً في العالم</p>
+  </div>
+  <div class="dest-grid">
+    <div class="dest-card">
+      <img src="image-1.jpg" alt="مكة المكرمة">
+      <div class="dest-overlay">
+        <div class="dest-country">المملكة العربية السعودية</div>
+        <div class="dest-name">مكة المكرمة</div>
+      </div>
+      <div class="dest-tag">✨ الأكثر حجزاً</div>
+    </div>
+    <div class="dest-card">
+      <img src="image-3.jpg" alt="الأهرامات">
+      <div class="dest-overlay">
+        <div class="dest-country">مصر</div>
+        <div class="dest-name">أهرامات الجيزة</div>
+      </div>
+      <div class="dest-tag">🏛 تراث عالمي</div>
+    </div>
+    <div class="dest-card">
+      <img src="image-6.jpg" alt="دبي">
+      <div class="dest-overlay">
+        <div class="dest-country">الإمارات</div>
+        <div class="dest-name">برج خليفة — دبي</div>
+      </div>
+      <div class="dest-tag">🌟 وجهة مميزة</div>
+    </div>
+    <div class="dest-card">
+      <img src="image-7.jpg" alt="تاج محل">
+      <div class="dest-overlay">
+        <div class="dest-country">الهند</div>
+        <div class="dest-name">تاج محل</div>
+      </div>
+    </div>
+    <div class="dest-card">
+      <img src="image-8.jpg" alt="سيدني">
+      <div class="dest-overlay">
+        <div class="dest-country">أستراليا</div>
+        <div class="dest-name">دار الأوبرا — سيدني</div>
+      </div>
+    </div>
+    <div class="dest-card">
+      <img src="image-9.jpg" alt="سور الصين">
+      <div class="dest-overlay">
+        <div class="dest-country">الصين</div>
+        <div class="dest-name">سور الصين العظيم</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section class="gallery" id="gallery">
+  <div class="section-header">
+    <div class="section-label">معرض الصور</div>
+    <h2>لحظات لا تُنسى</h2>
+    <p>صور حقيقية من رحلاتنا حول العالم</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="image-0.jpg" alt="معبد الأقصر"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+    <div class="gallery-item"><img src="image-2.jpg" alt="دبي المستقبل"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+    <div class="gallery-item"><img src="image-4.jpg" alt="جسر ذهبي"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+    <div class="gallery-item"><img src="image-5.jpg" alt="المتحف"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+    <div class="gallery-item"><img src="image-8.jpg" alt="سيدني"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+  </div>
+</section>
+
+<!-- ═══ WHY US ═══ -->
+<section class="why-us">
+  <div class="section-header light">
+    <div class="section-label">لماذا نحن؟</div>
+    <h2>تميّزنا يصنع الفرق</h2>
+    <p>نحن لسنا مجرد وكالة سفر، نحن شركاؤك في كل رحلة</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon"><i class="fas fa-award"></i></div>
+      <h3>خبرة 10 سنوات</h3>
+      <p>عقد كامل من الخبرة في تنظيم الرحلات وتقديم أفضل تجارب السفر</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+      <h3>رحلات مؤمّنة</h3>
+      <p>جميع رحلاتنا مؤمنة بالكامل لراحة بالك وحماية استثمارك</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><i class="fas fa-headset"></i></div>
+      <h3>دعم 24/7</h3>
+      <p>فريق دعم متاح على مدار الساعة طوال أيام الأسبوع لخدمتك</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><i class="fas fa-hand-holding-usd"></i></div>
+      <h3>أفضل الأسعار</h3>
+      <p>نضمن لك أفضل الأسعار مع جودة خدمة لا تُضاهى في كل وجهة</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta" id="contact">
+  <h2>🌍 ابدأ رحلتك الآن مع سفر كلاسيك</h2>
+  <p>لا تنتظر أكثر — تواصل معنا اليوم واحجز رحلة حلمك بأفضل الأسعار وأعلى مستوى من الخدمة</p>
+  <a href="tel:+201000000000" class="btn-navy"><i class="fas fa-phone"></i> اتصل بنا الآن</a>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo"><img src="logo-removebg-preview.png" alt="سفر كلاسيك"><p>سفر <span>كلاسيك</span></p></div>
+      <p>شركة رائدة في مجال السفر والسياحة، نقدم أفضل الباقات السياحية والتجارب الفريدة حول العالم.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>روابط سريعة</h4>
+      <ul>
+        <li><a href="#home"><i class="fas fa-chevron-left"></i> الرئيسية</a></li>
+        <li><a href="#about"><i class="fas fa-chevron-left"></i> من نحن</a></li>
+        <li><a href="#services"><i class="fas fa-chevron-left"></i> خدماتنا</a></li>
+        <li><a href="#destinations"><i class="fas fa-chevron-left"></i> وجهاتنا</a></li>
+        <li><a href="#contact"><i class="fas fa-chevron-left"></i> اتصل بنا</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>خدماتنا</h4>
+      <ul>
+        <li><a href="#"><i class="fas fa-chevron-left"></i> الحج والعمرة</a></li>
+        <li><a href="#"><i class="fas fa-chevron-left"></i> السياحة العربية</a></li>
+        <li><a href="#"><i class="fas fa-chevron-left"></i> السياحة العالمية</a></li>
+        <li><a href="#"><i class="fas fa-chevron-left"></i> حجز الفنادق</a></li>
+        <li><a href="#"><i class="fas fa-chevron-left"></i> تذاكر الطيران</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>تواصل معنا</h4>
+      <p><i class="fas fa-phone"></i> +20 100 000 0000</p>
+      <p><i class="fas fa-envelope"></i> info@safarclassic.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> القاهرة، جمهورية مصر العربية</p>
+      <p><i class="fab fa-whatsapp"></i> +20 100 000 0000</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <span>سفر كلاسيك</span> — جميع الحقوق محفوظة</p>
+    <p>صُمم بـ <span>❤</span> لعشاق السفر</p>
+  </div>
+</footer>
+
+<script>
+  // Hamburger
+  const hamburger = document.getElementById('hamburger');
+  const navLinks   = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    navLinks.classList.toggle('open');
+  });
+  navLinks.querySelectorAll('a:not(.lang-toggle)').forEach(l => {
+    l.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      navLinks.classList.remove('open');
+    });
+  });
+
+  // Dots
+  const container = document.getElementById('heroDots');
+  for (let i = 0; i < 28; i++) {
+    const d = document.createElement('span');
+    d.style.left = Math.random()*100+'%';
+    d.style.top  = Math.random()*100+'%';
+    d.style.animationDelay = (Math.random()*3)+'s';
+    d.style.animationDuration = (2+Math.random()*2)+'s';
+    container.appendChild(d);
+  }
+
+  // Active nav on scroll
+  const sections = document.querySelectorAll('section[id], header[id]');
+  const navAs = document.querySelectorAll('.nav-links li a:not(.lang-toggle)');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+    navAs.forEach(a => {
+      a.classList.remove('active');
+      if (a.getAttribute('href') === '#'+current) a.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>

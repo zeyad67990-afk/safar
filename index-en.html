@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safari Classic</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body dir="ltr">
+
+<nav id="navbar">
+  <div class="logo">
+    <img src="logo-removebg-preview.png" alt="Safari Classic Logo">
+    <p>Safari <span>Classic</span></p>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+    <li><a href="#about"><i class="fas fa-info-circle"></i> About Us</a></li>
+    <li><a href="#services"><i class="fas fa-suitcase-rolling"></i> Services</a></li>
+    <li><a href="#destinations"><i class="fas fa-map-marked-alt"></i> Destinations</a></li>
+    <li><a href="#contact"><i class="fas fa-phone"></i> Contact</a></li>
+    <li>
+      <a href="index.html" class="lang-toggle" title="التبديل إلى العربية">
+        <span class="lang-label active-lang">EN</span>
+        <i class="fas fa-globe"></i>
+        <span class="lang-label">ع</span>
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<header id="home">
+  <section class="hero">
+    <div class="hero-bg-dots" id="heroDots"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-star"></i> Your Premier Travel & Tourism Partner</div>
+      <h1>Your Journey<br>Starts with <span class="highlight">Safari Classic</span></h1>
+      <p>We offer the finest Hajj, Umrah, and worldwide tourism packages with the highest standards of service, comfort, and safety.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary"><i class="fas fa-calendar-check"></i> Book Your Trip</a>
+        <a href="#destinations" class="btn-secondary"><i class="fas fa-compass"></i> Explore Destinations</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><div class="stat-num">500+</div><div class="stat-label">Trips Completed</div></div>
+        <div class="stat-item"><div class="stat-num">20+</div><div class="stat-label">Destinations</div></div>
+        <div class="stat-item"><div class="stat-num">1000+</div><div class="stat-label">Happy Clients</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 520 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="260" cy="220" r="200" fill="rgba(37,99,184,0.12)"/>
+        <circle cx="260" cy="220" r="200" stroke="rgba(245,166,35,0.18)" stroke-width="1.5" stroke-dasharray="8 6"/>
+        <ellipse cx="260" cy="390" rx="185" ry="22" fill="rgba(245,166,35,0.12)"/>
+        <path d="M 80 120 Q 200 60 360 100" stroke="rgba(245,166,35,0.35)" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+        <g transform="translate(340,88) rotate(-15)">
+          <path d="M0 0 L28 -8 L32 0 L28 8 Z" fill="#F5A623"/>
+          <path d="M8 -8 L18 -20 L22 -18 L14 -4Z" fill="#F5A623" opacity="0.7"/>
+          <path d="M8 8 L18 20 L22 18 L14 4Z" fill="#F5A623" opacity="0.7"/>
+        </g>
+        <g opacity="0.7"><ellipse cx="120" cy="130" rx="30" ry="16" fill="white"/><ellipse cx="100" cy="138" rx="22" ry="14" fill="white"/><ellipse cx="140" cy="138" rx="22" ry="14" fill="white"/></g>
+        <g opacity="0.5"><ellipse cx="390" cy="155" rx="24" ry="13" fill="white"/><ellipse cx="372" cy="162" rx="18" ry="11" fill="white"/><ellipse cx="408" cy="162" rx="18" ry="11" fill="white"/></g>
+        <g fill="#F5A623"><circle cx="440" cy="200" r="3" opacity="0.5"/><circle cx="75" cy="280" r="2.5" opacity="0.45"/></g>
+        <g transform="translate(90,230)">
+          <rect x="0" y="60" width="70" height="110" fill="#C8824A" rx="2"/>
+          <rect x="18" y="100" width="34" height="70" fill="#b07040" rx="2"/>
+          <ellipse cx="35" cy="60" rx="35" ry="22" fill="#2E8B57"/>
+          <rect x="-10" y="10" width="12" height="100" fill="#C8824A" rx="2"/>
+          <rect x="68" y="10" width="12" height="100" fill="#C8824A" rx="2"/>
+        </g>
+        <g transform="translate(210,255)">
+          <rect x="0" y="0" width="100" height="110" fill="#1a1a2e" rx="3"/>
+          <rect x="0" y="28" width="100" height="22" fill="#8B6914" opacity="0.85"/>
+          <rect x="28" y="52" width="44" height="58" fill="#0d0d1a" rx="2"/>
+        </g>
+        <g transform="translate(330,240)">
+          <rect x="0" y="70" width="90" height="100" fill="#4A90D9" rx="3"/>
+          <rect x="-8" y="55" width="106" height="18" fill="#5a9de0" rx="2"/>
+          <ellipse cx="45" cy="55" rx="45" ry="28" fill="#D4A017"/>
+          <ellipse cx="45" cy="55" rx="40" ry="24" fill="#F0BE2A"/>
+          <circle cx="45" cy="28" r="5" fill="#F5A623"/>
+        </g>
+        <ellipse cx="262" cy="378" rx="175" ry="16" fill="#3a9e4a" opacity="0.85"/>
+        <ellipse cx="262" cy="378" rx="155" ry="11" fill="#45b855" opacity="0.7"/>
+        <ellipse cx="260" cy="310" rx="190" ry="55" stroke="rgba(245,166,35,0.3)" stroke-width="2" stroke-dasharray="12 8" fill="none"/>
+        <g transform="translate(42,300)">
+          <rect x="0" y="0" width="100" height="36" rx="18" fill="rgba(26,58,107,0.85)" stroke="rgba(245,166,35,0.4)" stroke-width="1"/>
+          <text x="50" y="23" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="700" fill="#F5A623">✈ Hajj &amp; Umrah</text>
+        </g>
+        <g transform="translate(372,290)">
+          <rect x="0" y="0" width="106" height="36" rx="18" fill="rgba(26,58,107,0.85)" stroke="rgba(245,166,35,0.4)" stroke-width="1"/>
+          <text x="53" y="23" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="11" font-weight="700" fill="#F5A623">🌍 World Tours</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+</header>
+
+<section class="about" id="about">
+  <div class="about-content">
+    <div class="about-tag"><i class="fas fa-info-circle"></i> About Us</div>
+    <h2>A Leading Name in<br><span>Travel & Tourism</span></h2>
+    <p>Safari Classic is a premier travel company specializing in unique and memorable travel experiences, founded to simplify Hajj, Umrah, and world tourism for our valued clients.</p>
+    <p>Our team of experts works tirelessly to ensure every trip exceeds your expectations, with a focus on quality, comfort, and safety in every detail.</p>
+    <div class="about-features">
+      <div class="about-feat"><i class="fas fa-shield-alt"></i> Safe & Trusted Trips</div>
+      <div class="about-feat"><i class="fas fa-headset"></i> 24/7 Support</div>
+      <div class="about-feat"><i class="fas fa-tag"></i> Competitive Prices</div>
+    </div>
+    <a href="#contact" class="btn-primary"><i class="fas fa-arrow-right"></i> Get In Touch</a>
+  </div>
+  <div class="about-visual">
+    <div class="about-img-wrap">
+      <img src="image-1.jpg" alt="Kaaba">
+      <div class="about-badge">✈ 500+ Successful Trips</div>
+    </div>
+    <div class="about-img-decor"><img src="image-0.jpg" alt="Luxor Temple"></div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-header light">
+    <div class="section-label">Our Services</div>
+    <h2>What We Offer</h2>
+    <p>Diverse packages for all tastes and budgets, with exceptional service at every step</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-kaaba"></i></div>
+      <h3>Hajj & Umrah</h3>
+      <p>Complete packages for Hajj & Umrah with premium accommodation near the Holy Mosques and full concierge service.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-globe-africa"></i></div>
+      <h3>Arab Tourism</h3>
+      <p>Explore the finest Arab destinations from Egypt's Pyramids to Dubai's skyscrapers and Islamic heritage treasures.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-globe-americas"></i></div>
+      <h3>World Tourism</h3>
+      <p>Trips to the most beautiful destinations in Europe, Asia and Australia with specialist guides and full support.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-hotel"></i></div>
+      <h3>Hotel Booking</h3>
+      <p>5-star hotel bookings in prime locations worldwide at exclusive prices for our valued clients.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-plane-departure"></i></div>
+      <h3>Flight Booking</h3>
+      <p>Best flight prices across all airlines with guaranteed shortest transfer times and best routes.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon"><i class="fas fa-users"></i></div>
+      <h3>Group Tours</h3>
+      <p>Organised group tours at special prices covering accommodation, transport and a dedicated tour guide.</p>
+    </div>
+  </div>
+</section>
+
+<section class="destinations" id="destinations">
+  <div class="section-header">
+    <div class="section-label">Destinations</div>
+    <h2>Discover Amazing Destinations</h2>
+    <p>From the Holy Sites to the Wonders of the World, we take you to the most magical places on earth</p>
+  </div>
+  <div class="dest-grid">
+    <div class="dest-card">
+      <img src="image-1.jpg" alt="Mecca">
+      <div class="dest-overlay"><div class="dest-country">Saudi Arabia</div><div class="dest-name">Mecca</div></div>
+      <div class="dest-tag">✨ Most Booked</div>
+    </div>
+    <div class="dest-card">
+      <img src="image-3.jpg" alt="Pyramids">
+      <div class="dest-overlay"><div class="dest-country">Egypt</div><div class="dest-name">Giza Pyramids</div></div>
+      <div class="dest-tag">🏛 World Heritage</div>
+    </div>
+    <div class="dest-card">
+      <img src="image-6.jpg" alt="Dubai">
+      <div class="dest-overlay"><div class="dest-country">UAE</div><div class="dest-name">Burj Khalifa — Dubai</div></div>
+      <div class="dest-tag">🌟 Featured</div>
+    </div>
+    <div class="dest-card">
+      <img src="image-7.jpg" alt="Taj Mahal">
+      <div class="dest-overlay"><div class="dest-country">India</div><div class="dest-name">Taj Mahal</div></div>
+    </div>
+    <div class="dest-card">
+      <img src="image-8.jpg" alt="Sydney">
+      <div class="dest-overlay"><div class="dest-country">Australia</div><div class="dest-name">Sydney Opera House</div></div>
+    </div>
+    <div class="dest-card">
+      <img src="image-9.jpg" alt="Great Wall">
+      <div class="dest-overlay"><div class="dest-country">China</div><div class="dest-name">Great Wall of China</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="section-header">
+    <div class="section-label">Gallery</div>
+    <h2>Unforgettable Moments</h2>
+    <p>Real photos from our trips around the world</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="image-0.jpg" alt="Luxor Temple"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+    <div class="gallery-item"><img src="image-2.jpg" alt="Dubai Future"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+    <div class="gallery-item"><img src="image-4.jpg" alt="Golden Bridge"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+    <div class="gallery-item"><img src="image-5.jpg" alt="Museum"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+    <div class="gallery-item"><img src="image-8.jpg" alt="Sydney"><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+  </div>
+</section>
+
+<section class="why-us">
+  <div class="section-header light">
+    <div class="section-label">Why Us?</div>
+    <h2>Our Difference Makes the Difference</h2>
+    <p>We're not just a travel agency — we're your partner on every journey</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card"><div class="why-icon"><i class="fas fa-award"></i></div><h3>10 Years Experience</h3><p>A full decade of expertise in organising trips and delivering the best travel experiences</p></div>
+    <div class="why-card"><div class="why-icon"><i class="fas fa-shield-alt"></i></div><h3>Insured Trips</h3><p>All our trips are fully insured for your peace of mind and to protect your investment</p></div>
+    <div class="why-card"><div class="why-icon"><i class="fas fa-headset"></i></div><h3>24/7 Support</h3><p>Our support team is available around the clock, every day of the week to serve you</p></div>
+    <div class="why-card"><div class="why-icon"><i class="fas fa-hand-holding-usd"></i></div><h3>Best Prices</h3><p>We guarantee the best prices with unmatched service quality at every destination</p></div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <h2>🌍 Start Your Journey with Safari Classic</h2>
+  <p>Don't wait — contact us today and book your dream trip at the best prices with the highest level of service</p>
+  <a href="tel:+201000000000" class="btn-navy"><i class="fas fa-phone"></i> Call Us Now</a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo"><img src="logo-removebg-preview.png" alt="Safari Classic"><p>Safari <span>Classic</span></p></div>
+      <p>A leading travel and tourism company offering the best tour packages and unique experiences around the world.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+        <li><a href="#destinations"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> Hajj & Umrah</a></li>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> Arab Tourism</a></li>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> World Tourism</a></li>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> Hotel Booking</a></li>
+        <li><a href="#"><i class="fas fa-chevron-right"></i> Flight Tickets</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>Contact Us</h4>
+      <p><i class="fas fa-phone"></i> +20 100 000 0000</p>
+      <p><i class="fas fa-envelope"></i> info@safarclassic.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> Cairo, Egypt</p>
+      <p><i class="fab fa-whatsapp"></i> +20 100 000 0000</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 <span>Safari Classic</span> — All Rights Reserved</p>
+    <p>Made with <span>❤</span> for travel lovers</p>
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks   = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => { hamburger.classList.toggle('open'); navLinks.classList.toggle('open'); });
+  navLinks.querySelectorAll('a:not(.lang-toggle)').forEach(l => {
+    l.addEventListener('click', () => { hamburger.classList.remove('open'); navLinks.classList.remove('open'); });
+  });
+  const container = document.getElementById('heroDots');
+  for (let i = 0; i < 28; i++) {
+    const d = document.createElement('span');
+    d.style.left = Math.random()*100+'%'; d.style.top = Math.random()*100+'%';
+    d.style.animationDelay = (Math.random()*3)+'s'; d.style.animationDuration = (2+Math.random()*2)+'s';
+    container.appendChild(d);
+  }
+  const sections = document.querySelectorAll('section[id], header[id]');
+  const navAs = document.querySelectorAll('.nav-links li a:not(.lang-toggle)');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+    navAs.forEach(a => { a.classList.remove('active'); if (a.getAttribute('href') === '#'+current) a.classList.add('active'); });
+  });
+</script>
+</body>
+</html>
